@@ -161,3 +161,13 @@ VP = -4
 - `docs/ideas.md` — แนวคิดก่อนใช้ AI + AI review
 - `docs/design.md` — Requirements / I-O contract / Architecture diagram
 - `docs/validation.md` — กรณีตรวจสอบผล (J1-J6) พร้อม manual calculation
+
+
+---
+
+## Lab 06 (ต่อยอด)
+มีโปรแกรม Interactive สำหรับ Lab 06 รองรับ 3 ตระกูล FET (JFET, d-MOSFET, e-MOSFET):
+- Web UI (แนะนำ): `python lab06_web.py` แล้วเปิด `http://127.0.0.1:8006` (หรือดับเบิลคลิก `run_lab06_web.bat`)
+- Desktop GUI (Tkinter): `python lab06_app.py` (หรือดับเบิลคลิก `run_lab06.bat`)
+- เอกสารออกแบบ: `docs/design_lab06.md`
+- สรุปใช้งาน: `README_LAB06.md`
